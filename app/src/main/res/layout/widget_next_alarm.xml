@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_hero_dark_bg"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/widget_next_overline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NEXT ALARM"
+        android:textColor="#9E9EA6"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:fontFamily="monospace" />
+
+    <ImageView
+        android:id="@+id/widget_next_dot_clock"
+        android:layout_width="156dp"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:scaleType="fitStart"
+        android:contentDescription="Next alarm time" />
+
+    <TextView
+        android:id="@+id/widget_next_fallback_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="06:30"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/widget_next_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Tomorrow · Run (30s)"
+        android:textColor="#D0D0D6"
+        android:textSize="13sp"
+        android:maxLines="1" />
+
+</LinearLayout>

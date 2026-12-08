@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">WakeMotion</string>
+    <string name="app_tagline">The alarm that gets you moving.</string>
+    <string name="widget_next_alarm_desc">Displays your next scheduled WakeMotion alarm and challenge.</string>
+    <string name="widget_countdown_desc">Live countdown to your next WakeMotion alarm.</string>
+    <string name="widget_streak_desc">Shows your current wake-up streak and consistency.</string>
+    <string name="widget_weekly_desc">Shows your weekly alarm completion activity.</string>
+    <string name="widget_quick_alarm_desc">Quickly toggle or add a WakeMotion alarm.</string>
+    <string name="widget_status_desc">Shows alarm scheduling reliability and sensor status.</string>
+    <string name="widget_today_reminders_desc">Displays reminders and alarms scheduled for today.</string>
+    <string name="widget_upcoming_reminders_desc">Shows upcoming scheduled alarms and reminders.</string>
+    <string name="widget_quick_timer_desc">Quickly start a countdown timer alarm.</string>
+    <string name="widget_checklist_desc">Shows active non-private reminder checklist tasks.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "WakeMotion",
+  "description": "Activity-based alarm clock that verifies real physical movement using device sensors before dismissing alarms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bento_bg"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="COUNTDOWN"
+        android:textColor="@color/widget_text_secondary"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:fontFamily="monospace" />
+
+    <TextView
+        android:id="@+id/widget_countdown_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="in 7h 45m"
+        android:textColor="@color/widget_accent"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/widget_countdown_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Morning Alarm · 06:30"
+        android:textColor="@color/widget_text_primary"
+        android:textSize="12sp"
+        android:maxLines="1" />
+
+</LinearLayout>
